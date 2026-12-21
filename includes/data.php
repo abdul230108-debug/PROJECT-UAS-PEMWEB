@@ -116,7 +116,7 @@ $anggota_tim = [
         "foto" => "assets/img/foto4.jpeg"
     ],
     [
-        "nama" => "Maudy",
+        "nama" => "Maudy Nurfadillah Adian",
         "nim" => "01101260008",
         "peran" => "Presentation Developer",
         "foto" => "assets/img/foto3.jpeg"
