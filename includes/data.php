@@ -94,31 +94,31 @@ $anggota_tim = [
     [
         "nama" => "Abdul Rahman",
         "nim" => "0110126016",
-        "peran" => "Ketua & Backend PHP",
+        "peran" => "Lead Developer",
         "foto" => "assets/img/foto1.jpeg"
     ],
     [
-        "nama" => "mopal",
-        "nim" => "0110126002",
-        "peran" => "Desain UI Bootstrap",
+        "nama" => "Maufal Rizki Maula",
+        "nim" => "011012606061",
+        "peran" => "Repository & Documentation Developer",
         "foto" => "assets/img/foto5.jpeg"
     ],
     [
         "nama" => "Niken Ayu Lestari",
         "nim" => "0110126016",
-        "peran" => "Dokumentasi & Konten",
+        "peran" => "Content Developer",
         "foto" => "assets/img/foto2.jpeg"
     ],
     [
         "nama" => "Sarah Qonita",
-        "nim" => "0110126016",
-        "peran" => "Pengujian & UI",
+        "nim" => "0110126104",
+        "peran" => "QA & Moderator",
         "foto" => "assets/img/foto4.jpeg"
     ],
     [
         "nama" => "Maudy",
-        "nim" => "0110126016",
-        "peran" => "Riset & Presentasi",
+        "nim" => "01101260008",
+        "peran" => "Presentation Developer",
         "foto" => "assets/img/foto3.jpeg"
     ]
 ];
