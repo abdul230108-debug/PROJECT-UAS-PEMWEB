@@ -23,7 +23,7 @@ $kuliner_unggulan  = $daftar_kuliner[0] ?? null;
     <div class="col-12">
         <div class="position-relative rounded-3 overflow-hidden shadow-sm bg-dark" style="min-height: 280px;">
             <img
-                src="assets/img/banner.jpg"
+                src="gambar/banner.jpg"
                 alt="Panorama Wisata Jakarta"
                 class="w-100 h-100 position-absolute top-0 start-0"
                 style="object-fit: cover; filter: brightness(0.45);"
