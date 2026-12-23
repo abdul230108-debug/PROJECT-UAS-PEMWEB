@@ -110,7 +110,7 @@ $kuliner_unggulan  = $daftar_kuliner[0] ?? null;
             <div class="list-group list-group-flush mb-3">
                 <a href="destinasi.php" class="list-group-item list-group-item-action px-0">Destinasi &amp; Sejarah</a>
                 <a href="kuliner.php" class="list-group-item list-group-item-action px-0">Kuliner Khas</a>
-                <a href="kalkulator.php" class="list-group-item list-group-item-action px-0">Kalkulator Tiket</a>
+                <a href="kuis.php" class="btn btn-sm btn-outline-success">Coba Kuis Jakarta</a>
                 <a href="about.php" class="list-group-item list-group-item-action px-0">About Us</a>
                 <a href="contact.php" class="list-group-item list-group-item-action px-0">Contact Us</a>
             </div>
