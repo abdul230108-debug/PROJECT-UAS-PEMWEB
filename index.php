@@ -1,6 +1,8 @@
 <?php
-include 'includes/data.php';
-include 'includes/header.php';
+$pageTitle = 'Home - Jelajah Jakarta';
+
+require_once __DIR__ . '/includes/data.php';
+require_once __DIR__ . '/includes/header.php';
 
 date_default_timezone_set('Asia/Jakarta');
 $jam = (int) date('H');
@@ -27,13 +29,13 @@ $kuliner_unggulan  = $daftar_kuliner[0] ?? null;
                 alt="Panorama Wisata Jakarta"
                 class="w-100 h-100 position-absolute top-0 start-0"
                 style="object-fit: cover; filter: brightness(0.45);"
-                onerror="this.onerror=null;this.src='assets/img/monas.jpg';"
+                onerror="this.onerror=null;this.src='gambar/monas.jpg';"
             >
             <div class="position-relative p-4 p-md-5 text-white d-flex flex-column justify-content-center" style="min-height: 280px;">
                 <span class="badge bg-warning text-dark mb-2 align-self-start"><?= htmlspecialchars(date('l, d F Y')) ?></span>
                 <h1 class="display-6 fw-bold mb-2"><?= htmlspecialchars($sapaan) ?>, Penjelajah Jakarta!</h1>
                 <p class="col-lg-8 mb-0">
-                    Gambaran singkat destinasi, sejarah, dan kuliner khas ibu kota dalam satu portal.
+                    Gambaran singkat destinasi, budaya, dan kuliner khas ibu kota dalam satu portal.
                 </p>
             </div>
         </div>
@@ -51,7 +53,7 @@ $kuliner_unggulan  = $daftar_kuliner[0] ?? null;
             </div>
             <div class="d-flex gap-2">
                 <a href="destinasi.php" class="btn btn-sm btn-primary">Buka Katalog Destinasi</a>
-                <a href="kalkulator.php" class="btn btn-sm btn-outline-success">Hitung Tiket</a>
+                <a href="kuis.php" class="btn btn-sm btn-outline-success">Coba Kuis Jakarta</a>
             </div>
         </div>
     </div>
@@ -110,7 +112,8 @@ $kuliner_unggulan  = $daftar_kuliner[0] ?? null;
             <div class="list-group list-group-flush mb-3">
                 <a href="destinasi.php" class="list-group-item list-group-item-action px-0">Destinasi &amp; Sejarah</a>
                 <a href="kuliner.php" class="list-group-item list-group-item-action px-0">Kuliner Khas</a>
-                <a href="kuis.php" class="btn btn-sm btn-outline-success">Coba Kuis Jakarta</a>
+                <a href="budaya.php" class="list-group-item list-group-item-action px-0">Budaya Betawi</a>
+                <a href="kuis.php" class="list-group-item list-group-item-action px-0">Kuis Interaktif</a>
                 <a href="about.php" class="list-group-item list-group-item-action px-0">About Us</a>
                 <a href="contact.php" class="list-group-item list-group-item-action px-0">Contact Us</a>
             </div>
@@ -126,15 +129,15 @@ $kuliner_unggulan  = $daftar_kuliner[0] ?? null;
     <div class="col-12">
         <div class="p-3 p-md-4 bg-white border rounded-3 shadow-sm d-flex flex-wrap justify-content-between align-items-center gap-2">
             <div>
-                <strong>Siap menyusun rencana liburan ke Jakarta?</strong>
-                <span class="text-muted">Cek estimasi biaya tiket atau kirim saran destinasi untuk tim kami.</span>
+                <strong>Siap menguji wawasan tentang Jakarta?</strong>
+                <span class="text-muted">Coba kuis 10 soal atau kirim saran dan komentar untuk tim kami.</span>
             </div>
             <div class="d-flex gap-2">
-                <a href="kalkulator.php" class="btn btn-sm btn-success">Kalkulator Tiket</a>
+                <a href="kuis.php" class="btn btn-sm btn-success">Mulai Kuis</a>
                 <a href="contact.php" class="btn btn-sm btn-outline-secondary">Hubungi Kami</a>
             </div>
         </div>
     </div>
 </div>
 
-<?php include 'includes/footer.php'; ?>
+<?php require_once __DIR__ . '/includes/footer.php'; ?>

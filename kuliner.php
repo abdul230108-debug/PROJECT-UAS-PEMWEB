@@ -1,6 +1,8 @@
 <?php
-include 'includes/data.php';
-include 'includes/header.php';
+$pageTitle = 'Kuliner - Jelajah Jakarta';
+
+require_once __DIR__ . '/includes/data.php';
+require_once __DIR__ . '/includes/header.php';
 
 $jenis_dipilih = isset($_GET['jenis']) ? $_GET['jenis'] : 'Semua';
 ?>
@@ -48,4 +50,4 @@ $jenis_dipilih = isset($_GET['jenis']) ? $_GET['jenis'] : 'Semua';
     <?php endforeach; ?>
 </div>
 
-<?php include 'includes/footer.php'; ?>
+<?php require_once __DIR__ . '/includes/footer.php'; ?>

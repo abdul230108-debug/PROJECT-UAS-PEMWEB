@@ -1,6 +1,8 @@
 <?php
-include 'includes/data.php';
-include 'includes/header.php';
+$pageTitle = 'Destinasi - Jelajah Jakarta';
+
+require_once __DIR__ . '/includes/data.php';
+require_once __DIR__ . '/includes/header.php';
 
 // Ambil pilihan kategori dari URL ($_GET), jika tidak ada set ke 'Semua'
 $kategori_dipilih = isset($_GET['kategori']) ? $_GET['kategori'] : 'Semua';
@@ -92,4 +94,4 @@ $kategori_dipilih = isset($_GET['kategori']) ? $_GET['kategori'] : 'Semua';
     <?php endforeach; ?>
 </div>
 
-<?php include 'includes/footer.php'; ?>
+<?php require_once __DIR__ . '/includes/footer.php'; ?>

@@ -37,21 +37,21 @@ $timSosmed = [
         'role'   => 'Anggota',
         'foto'   => 'gambar/foto2.jpeg',
         'ig'     => 'https://instagram.com/kennnn_ra',
-        'github' => 'https://github.com/USERNAME_GH_NIKEN',
+        'github' => 'https://github.com/nikenayulestari272008-eng',
     ],
     [
         'nama'   => 'Sarah Qonita',
         'role'   => 'Ketua',
         'foto'   => 'gambar/foto4.jpeg',
         'ig'     => 'https://instagram.com/srahqnita',
-        'github' => 'https://github.com/USERNAME_GH_SARAH',
+        'github' => 'https://github.com/sarahqonita04',
     ],
     [
         'nama'   => 'Maudy Nurfadillah Adian',
         'role'   => 'Anggota',
         'foto'   => 'gambar/foto3.jpeg',
         'ig'     => 'https://instagram.com/nrfdil.aa',
-        'github' => 'https://github.com/USERNAME_GH_MAUDY',
+        'github' => 'https://github.com/0110126008-glitch',
     ],
 ];
 

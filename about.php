@@ -1,6 +1,8 @@
 <?php
-include 'includes/data.php';
-include 'includes/header.php';
+$pageTitle = 'About Us - Jelajah Jakarta';
+
+require_once __DIR__ . '/includes/data.php';
+require_once __DIR__ . '/includes/header.php';
 ?>
 
 <h2 class="mb-4">Tim Pengembang</h2>
@@ -24,4 +26,4 @@ include 'includes/header.php';
     <?php endforeach; ?>
 </div>
 
-<?php include 'includes/footer.php'; ?>
+<?php require_once __DIR__ . '/includes/footer.php'; ?>
