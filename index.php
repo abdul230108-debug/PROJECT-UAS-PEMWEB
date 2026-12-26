@@ -61,7 +61,7 @@ $kuliner_unggulan = !empty($daftar_kuliner)
     </div>
 </div>
 
-<!-- Row 3 (9 & 3): Konten Utama & Panel Samping -->
+<!-- Row 3 (9 & 3): Konten Utama & sidebar -->
 <div class="row g-3 mb-3">
     <div class="col-lg-9">
         <div class="p-4 bg-white border rounded-3 shadow-sm h-100">
