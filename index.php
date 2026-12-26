@@ -16,8 +16,14 @@ if ($jam < 12) {
     $sapaan = "Selamat Malam";
 }
 
-$destinasi_unggulan = $daftar_wisata[0] ?? null;
-$kuliner_unggulan  = $daftar_kuliner[0] ?? null;
+// Otomatis berganti setiap hari berdasarkan urutan hari dalam setahun
+$hari_ke = (int) date('z');
+$destinasi_unggulan = !empty($daftar_wisata)
+    ? $daftar_wisata[$hari_ke % count($daftar_wisata)]
+    : null;
+$kuliner_unggulan = !empty($daftar_kuliner)
+    ? $daftar_kuliner[$hari_ke % count($daftar_kuliner)]
+    : null;
 ?>
 
 <!-- Row 1 (12): Hero Banner -->
@@ -34,9 +40,6 @@ $kuliner_unggulan  = $daftar_kuliner[0] ?? null;
             <div class="position-relative p-4 p-md-5 text-white d-flex flex-column justify-content-center" style="min-height: 280px;">
                 <span class="badge bg-warning text-dark mb-2 align-self-start"><?= htmlspecialchars(date('l, d F Y')) ?></span>
                 <h1 class="display-6 fw-bold mb-2"><?= htmlspecialchars($sapaan) ?>, Penjelajah Jakarta!</h1>
-                <p class="col-lg-8 mb-0">
-                    Gambaran singkat destinasi, budaya, dan kuliner khas ibu kota dalam satu portal.
-                </p>
             </div>
         </div>
     </div>
@@ -53,7 +56,6 @@ $kuliner_unggulan  = $daftar_kuliner[0] ?? null;
             </div>
             <div class="d-flex gap-2">
                 <a href="destinasi.php" class="btn btn-sm btn-primary">Buka Katalog Destinasi</a>
-                <a href="kuis.php" class="btn btn-sm btn-outline-success">Coba Kuis Jakarta</a>
             </div>
         </div>
     </div>
@@ -117,7 +119,7 @@ $kuliner_unggulan  = $daftar_kuliner[0] ?? null;
                 <a href="contact.php" class="list-group-item list-group-item-action px-0">Contact Us</a>
             </div>
             <div class="p-3 bg-light rounded-2 small text-muted">
-                Tip: buka menu <strong>Destinasi</strong> lalu klik <em>Baca Sejarah</em> untuk melihat riwayat lengkap tiap lokasi.
+                Tips: buka menu <strong>Destinasi</strong> lalu klik <em>Baca Sejarah</em> untuk melihat riwayat lengkap tiap lokasi.
             </div>
         </div>
     </div>
@@ -128,11 +130,11 @@ $kuliner_unggulan  = $daftar_kuliner[0] ?? null;
     <div class="col-12">
         <div class="p-3 p-md-4 bg-white border rounded-3 shadow-sm d-flex flex-wrap justify-content-between align-items-center gap-2">
             <div>
-                <strong>Siap menguji wawasan tentang Jakarta?</strong>
-                <span class="text-muted">Coba kuis 10 soal atau kirim saran dan komentar untuk tim kami.</span>
+                <strong>Punya saran atau rekomendasi tempat?</strong>
+                <span class="text-muted">Kirim masukan dan komentar untuk membantu kami mengembangkan Jelajah Jakarta.</span>
             </div>
             <div class="d-flex gap-2">
-                <a href="kuis.php" class="btn btn-sm btn-success">Mulai Kuis</a>
+                <a href="destinasi.php" class="btn btn-sm btn-primary">Lihat Destinasi</a>
                 <a href="contact.php" class="btn btn-sm btn-outline-secondary">Hubungi Kami</a>
             </div>
         </div>
