@@ -1,5 +1,5 @@
 <?php
-// Data Destinasi Wisata (untuk Menu Destinasi & Kalkulator)
+// Data Destinasi Wisata (untuk Menu Destinasi)
 $daftar_wisata = [
     [
         "nama" => "Monumen Nasional (Monas)",
@@ -46,7 +46,7 @@ $daftar_wisata = [
         "kategori" => "Edukasi",
         "lokasi" => "Jakarta Selatan",
         "harga" => 0,
-        "gambar" => "gambar/setu-Babakan.jpg",
+        "gambar" => "gambar/setu-babakan.jpg",
         "deskripsi" => "Cagar budaya dan Pusat Perkampungan Betawi di Srengseng Sawah, Jagakarsa.",
         "sejarah" => "Setu Babakan (atau Situ Babakan) adalah cagar budaya di Srengseng Sawah, Kecamatan Jagakarsa, Jakarta Selatan. Dalam bahasa Sunda, 'situ' berarti danau dan 'babakan' berarti kampung baru karena diapit tiga danau. Pada 2004 (bertepatan dengan HUT DKI ke-474), kawasan seluas 175 hektare ini dijadikan Pusat Perkampungan Betawi yang mencakup Kebun Rakyat, perkampungan Betawi asli, serta danau untuk pertanian, perikanan keramba, pemancingan, kerajinan tangan, hingga pembuatan kuliner khas seperti dodol Betawi dan bir pletok. Setiap Sabtu dan Minggu juga digelar kesenian Betawi seperti Tari Cokek, Tari Topeng, Lenong, dan Ondel-ondel.",
         "sumber" => "https://id.wikipedia.org/wiki/Setu_Babakan"
@@ -99,13 +99,13 @@ $anggota_tim = [
     ],
     [
         "nama" => "Maufal Rizki Maula",
-        "nim" => "011012606061",
+        "nim" => "0110126061",
         "peran" => "Anggota",
         "foto" => "gambar/foto5.jpeg"
     ],
     [
         "nama" => "Niken Ayu Lestari",
-        "nim" => "0110126016",
+        "nim" => "0110126164",
         "peran" => "Anggota",
         "foto" => "gambar/foto2.jpeg"
     ],
@@ -117,7 +117,7 @@ $anggota_tim = [
     ],
     [
         "nama" => "Maudy Nurfadillah Adian",
-        "nim" => "01101260008",
+        "nim" => "0110126008",
         "peran" => "Anggota",
         "foto" => "gambar/foto3.jpeg"
     ]

@@ -20,7 +20,6 @@
         <li class="nav-item"><a class="nav-link" href="destinasi.php">Destinasi</a></li>
         <li class="nav-item"><a class="nav-link" href="kuliner.php">Kuliner</a></li>
         <li class="nav-item"><a class="nav-link" href="budaya.php">Budaya</a></li>
-        <li class="nav-item"><a class="nav-link" href="kuis.php">Kuis</a></li>
         <li class="nav-item"><a class="nav-link" href="about.php">About Us</a></li>
         <li class="nav-item"><a class="nav-link" href="contact.php">Contact Us</a></li>
         
